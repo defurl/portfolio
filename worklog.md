@@ -1,4 +1,4 @@
-<!-- worklog-sync: lastCommitSha=01eb3e3d2e43732c74bdeee9e0b2221c6a48bd17 -->
+<!-- worklog-sync: lastCommitSha=95b8ca20f0b47411b0fa5befe22781f53bae5178 -->
 # worklog.md
 
 > One-line-per-line decision log. Append after every meaningful change.
@@ -1164,3 +1164,6 @@ Detailed iteration history is below for reference.
 
 ## 2026-12-19 — auto-synced from git log
 - chore(ci): sync roadmap metadata [skip ci] (`01eb3e3`)
+
+## 2026-12-20 — auto-synced from git log
+- chore(ci): sync roadmap metadata [skip ci] (`95b8ca2`)
